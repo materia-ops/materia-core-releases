@@ -1,0 +1,20 @@
+{
+  "snapshot": "2026-07-16",
+  "note": "Snapshot of projectreforged.github.io/wotlk/downloads (SPA, no public manifest). The app refreshes itself from the public mirror repo's catalog.json on launch; Settings -> Import catalog overrides manually. cls: CORE=install always, ENVSET=B+D+E install together, OPTIONAL=your choice.",
+  "dxvkRecommended": "2.7.1",
+  "patchBase": "https://pub-0f05631d243e4046993fc02ca7be9542.r2.dev/Wrath%20of%20the%20Lich%20King/patches/",
+  "patches": {
+    "A": { "n": "Player Characters & NPCs", "v": "1.1.2", "cls": "CORE", "req": [], "comp": [] },
+    "B": { "n": "Buildings", "v": "1.0.2", "cls": "ENVSET", "req": [], "comp": ["D", "E"] },
+    "C": { "n": "Creatures", "v": "1.1.2", "cls": "CORE", "req": [], "comp": [] },
+    "D": { "n": "Doodads", "v": "1.0.5", "cls": "ENVSET", "req": [], "comp": ["B", "E"] },
+    "E": { "n": "Environment", "v": "1.0.0", "cls": "ENVSET", "req": [], "comp": ["B", "D"] },
+    "G": { "n": "Gear & Weapons", "v": "1.1.2", "cls": "CORE", "req": [], "comp": [] },
+    "I": { "n": "Interface", "v": "1.1.1", "cls": "CORE", "req": [], "comp": [] },
+    "M": { "n": "Maps & Loading Screens", "v": "1.1.0", "cls": "OPTIONAL", "req": [], "comp": [] },
+    "N": { "n": "Darker Nights", "v": "1.0.0", "cls": "OPTIONAL", "req": [], "comp": [] },
+    "P": { "n": "Spell Particle Effects", "v": "1.0.0", "cls": "OPTIONAL", "req": [], "comp": [] },
+    "S": { "n": "Sounds & Music", "v": "1.1.1", "cls": "OPTIONAL", "req": ["M"], "comp": [], "standalone": "extras/patch-S.mpq" },
+    "U": { "n": "Upright Orcs", "v": "1.0.4", "cls": "OPTIONAL", "req": ["A", "C"], "comp": [] }
+  }
+}
