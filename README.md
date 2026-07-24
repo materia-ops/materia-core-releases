@@ -1,16 +1,22 @@
-# Reforged Manager — releases
+# Materia Core — releases
 
-Public release feed for **Reforged Manager**, a desktop manager for a Project Reforged
-WoW 3.3.5a install (patches, mods, config repair, game launch). The source lives in a
-private repository; this repo carries only the release artifacts:
+Public release feed for **Materia Core**, the Materia realm's desktop client manager for a
+WoW 3.3.5a install (patches, mods, addons, config repair, game launch). The source lives in
+a private repository; this repo carries the release artifacts and small live-served content:
 
-- `Reforged Manager Setup X.Y.Z.exe` — Windows NSIS installer
+- `Materia-Core-Setup-X.Y.Z.exe` — Windows NSIS installer
 - `*.exe.blockmap` — differential-download map used by the auto-updater
 - `latest.yml` — the [electron-updater](https://www.electron.build/auto-update) feed the
   installed app polls (on launch and every 4 hours)
-- `SHA256SUMS.txt` — checksums for verifying hand-downloaded installers
+- `SHA256SUMS.txt` — checksums for verifying hand-downloaded installers, with
+  `SHA256SUMS.txt.sig` an RSA-SHA256 signature by the release key
+  (`build/materia-release-key.pub` in the source repo)
+- `Materia-Core-Setup-Stub.exe` — the seed stub bundled into prepared client folders as
+  `Materia Core Setup.exe` (installs the app silently, then hands off)
+- `catalog.json` and `weakauras/` — content the installed app fetches live (e.g. the
+  Materia-fixed WeakAuras import strings)
 
-Install once from the [latest release](https://github.com/Malpractis/reforged-manager-releases/releases/latest);
+Install once from the [latest release](https://github.com/materia-ops/materia-core-releases/releases/latest);
 the app keeps itself updated after that. The build is unsigned, so SmartScreen will warn on
 first install ("More info" → "Run anyway") — subsequent auto-updates are applied in-app and
 verified against the sha512 in `latest.yml`.
